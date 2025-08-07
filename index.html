@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Film Finder</title>
+</head>
+<body>
+    <div class="container">
+        <form class="form_wrapper">
+            <fieldset>
+                <legend>Пошук за назвою</legend>
+            </fieldset>
+
+            <label for="title">Назва:</label>
+            <input type="text" id="title" name="title">
+
+            <label for="year">Рік:</label>
+            <input type="text" id="year" name="year">
+
+            <label for="length">Довжина:</label>
+            <select id="length" name="length">
+                <option value="1">Коротка</option>
+                <option value="2">Довга</option>
+            </select>
+
+            <button class="go-btn">Шукати</button>
+
+            <div class="loading hidden">
+                <img src="img/68315b_30dbad1140034a3da3c59278654e1655~mv2.gif">
+            </div>
+            <span class="error-span error hidden"></span>
+        </form>
+            <div id="film-info" class="hidden">
+        <h2 id="film-title"></h2>
+     <p><strong>Рік:</strong> <span id="film-year"></span></p>
+     <p><strong>Жанр:</strong> <span id="film-genre"></span></p>
+     <p><strong>Рейтинг IMDb:</strong> <span id="film-rating"></span></p>
+     <p><strong>Опис:</strong> <span id="film-plot"></span></p>
+     <img id="film-poster" src="" alt="Постер фільму">
+</div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
